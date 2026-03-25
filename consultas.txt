@@ -1,0 +1,44 @@
+USE agenda;
+
+CREATE TABLE clientes (
+   id INT AUTO_INCREMENT PRIMARY KEY,
+   nombre VARCHAR(50),
+   apellidos VARCHAR(50),
+   telefono VARCHAR(20),
+   direccion varchar(100),
+   correo varchar(60),
+   code_user varchar (15)
+   
+);
+
+DROP TABLE clientes;
+
+
+##  insertar datos
+
+
+INSERT INTO clientes (nombre, apellidos, telefono, direccion, correo, code_user)
+VALUES
+("pepito", "marti marti", "986767676","calle 23423", "pepito@example.com","codigo12345"),
+("maria", "lopez lopez", "912345678", "calle abc 12", "maria@example.com", "codigo67890"),
+("juan", "perez perez", "987654321", "av. siempre viva 123", "juan@example.com", "codigo11223"),
+("ana", "garcia garcia", "912233445", "calle luna 5", "ana@example.com", "codigo33445"),
+("carlos", "sanchez rodriguez", "987112233", "av. sol 10", "carlos@example.com", "codigo55667"),
+("laura", "fernandez", "912345987", "calle estrella 20", "laura@example.com", "codigo77889"),
+("sofia", "gomez", "912345678", "calle del rio 7", "sofia@example.com", "codigo99001");
+
+
+Select * from clientes;
+
+
+select * from clientes where nombre like "%ari%";
+
+
+
+
+
+
+
+
+
+
